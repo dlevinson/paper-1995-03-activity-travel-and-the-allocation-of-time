@@ -1,0 +1,42 @@
+TABLE 7.,,Factors affecting time spent at activities: results of OLS regressions
+
+Independent,,        Dependent Variables: time spent at
+Variables,|,Home,,Shop,,Other
+-,|,-,-,-,-,-,-
+"Male [0,1]",|,-5.9,,-4.3,,-24.1
+,|,(-1.0),,(-2.3),**,(-6.8),***
+,|
+Married to the head of,|,48.7,,5.74,,-40.9
+"the household [0,1]",|,(7.6),***,(2.8),***,(-10.3),***
+,|
+Number of children less,|,9.2,,0.5,,6
+than 16 years old [N],|,(3.4),***,(0.6),,(3.6),***
+,|
+Work outside the home,|,-262.9,,-30.8,,-62.9
+"[0,1]",|,(-44.2),***,(-16.1),***,(-17.0),***
+,|
+"Work at home [0,1]",|,37.6,,0.1,,-44.9
+,|,(8.5),***,(0.04),,(-6.3),***
+,|
+Lives in single family,|,10.5,,-0.114,,-1.5
+"home [0,1]",|,(1.7),*,(-0.06),,(-0.4)
+,|
+"Licensed driver [0,1]",|,-9.1,,1.6,,-2.1
+,|,(-2.5),**,(1.4),,(0.9)
+,|
+Number of vehicles in,|,-4,,-0.02,,3.9
+the household [N],|,(-2.9),***,(-.04),,(4.5),***
+,|
+Constant [1],|,1056,,41.8,,100.7
+,|,(113.1),***,(13.9),***,(17.3),***
+,|
+R-squared,|,0.23,,0.04,,0.04
+F-Statistic,|,421.9,,51.7,,50.25
+(Significance F),|,(0.0),,(0.0),,(0.0)
+,|
+N,|,11079,,11079,,11079
+
+Note,,*   statistically significant at 0.10 probability level
+,,**  statistically significant at 0.05 probability level
+,,*** statistically significant at 0.01 probability level
+,,Number in parenthesis indicates t-statistic.

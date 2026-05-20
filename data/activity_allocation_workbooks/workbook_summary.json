@@ -1,0 +1,309 @@
+{
+  "generated": "2026-05-16 15:23:02 AEST",
+  "workbooks": [
+    {
+      "source": "data/activity_allocation_workbooks/original_legacy/activity_frequency_and_paper_tables_lotus_wk1.wk1",
+      "returncode": 0,
+      "stdout": "Converted data/activity_allocation_workbooks/original_legacy/activity_frequency_and_paper_tables_lotus_wk1.wk1 to data/activity_allocation_workbooks/modernized/xlsx/activity_frequency_and_paper_tables_lotus_wk1.xlsx using LibreOffice Calc Office Open XML.",
+      "stderr": "",
+      "xlsx": "data/activity_allocation_workbooks/modernized/xlsx/activity_frequency_and_paper_tables_lotus_wk1.xlsx",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "rows": 334,
+          "cols": 58,
+          "nonempty_rows": 218,
+          "formula_cells": 748,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet1.csv"
+        },
+        {
+          "sheet": "Sheet2",
+          "rows": 22,
+          "cols": 11,
+          "nonempty_rows": 20,
+          "formula_cells": 44,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet2.csv"
+        },
+        {
+          "sheet": "Sheet3",
+          "rows": 9,
+          "cols": 11,
+          "nonempty_rows": 7,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet3.csv"
+        },
+        {
+          "sheet": "Sheet4",
+          "rows": 11,
+          "cols": 9,
+          "nonempty_rows": 7,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet4.csv"
+        },
+        {
+          "sheet": "Sheet5",
+          "rows": 42,
+          "cols": 8,
+          "nonempty_rows": 40,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet5.csv"
+        },
+        {
+          "sheet": "Sheet6",
+          "rows": 1037,
+          "cols": 22,
+          "nonempty_rows": 27,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet6.csv"
+        },
+        {
+          "sheet": "Sheet7",
+          "rows": 36,
+          "cols": 22,
+          "nonempty_rows": 26,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet7.csv"
+        },
+        {
+          "sheet": "Sheet8",
+          "rows": 15,
+          "cols": 4,
+          "nonempty_rows": 11,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_frequency_and_paper_tables_lotus_wk1/Sheet8.csv"
+        }
+      ]
+    },
+    {
+      "source": "data/activity_allocation_workbooks/original_legacy/activity_allocation_tables_excel.xls",
+      "returncode": 0,
+      "stdout": "Converted data/activity_allocation_workbooks/original_legacy/activity_allocation_tables_excel.xls to data/activity_allocation_workbooks/modernized/xlsx/activity_allocation_tables_excel.xlsx using LibreOffice Calc Office Open XML.",
+      "stderr": "",
+      "xlsx": "data/activity_allocation_workbooks/modernized/xlsx/activity_allocation_tables_excel.xlsx",
+      "sheets": [
+        {
+          "sheet": "A",
+          "rows": 334,
+          "cols": 58,
+          "nonempty_rows": 218,
+          "formula_cells": 748,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/A.csv"
+        },
+        {
+          "sheet": "B",
+          "rows": 22,
+          "cols": 11,
+          "nonempty_rows": 20,
+          "formula_cells": 44,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/B.csv"
+        },
+        {
+          "sheet": "C",
+          "rows": 9,
+          "cols": 11,
+          "nonempty_rows": 7,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/C.csv"
+        },
+        {
+          "sheet": "D",
+          "rows": 11,
+          "cols": 9,
+          "nonempty_rows": 7,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/D.csv"
+        },
+        {
+          "sheet": "E",
+          "rows": 42,
+          "cols": 8,
+          "nonempty_rows": 40,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/E.csv"
+        },
+        {
+          "sheet": "Sheet1",
+          "rows": 29,
+          "cols": 13,
+          "nonempty_rows": 21,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/Sheet1.csv"
+        },
+        {
+          "sheet": "F",
+          "rows": 1036,
+          "cols": 22,
+          "nonempty_rows": 27,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/F.csv"
+        },
+        {
+          "sheet": "G",
+          "rows": 36,
+          "cols": 22,
+          "nonempty_rows": 26,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/G.csv"
+        },
+        {
+          "sheet": "H",
+          "rows": 15,
+          "cols": 4,
+          "nonempty_rows": 11,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/H.csv"
+        },
+        {
+          "sheet": "Current",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        },
+        {
+          "sheet": "ACT-MALES",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        },
+        {
+          "sheet": "OTHER-FREQ",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        },
+        {
+          "sheet": "SHOP-FREQ",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        }
+      ]
+    },
+    {
+      "source": "data/activity_allocation_workbooks/original_legacy/time_of_day_trip_distribution_excel.xls",
+      "returncode": 0,
+      "stdout": "Converted data/activity_allocation_workbooks/original_legacy/time_of_day_trip_distribution_excel.xls to data/activity_allocation_workbooks/modernized/xlsx/time_of_day_trip_distribution_excel.xlsx using LibreOffice Calc Office Open XML.",
+      "stderr": "",
+      "xlsx": "data/activity_allocation_workbooks/modernized/xlsx/time_of_day_trip_distribution_excel.xlsx",
+      "sheets": [
+        {
+          "sheet": "A",
+          "rows": 39,
+          "cols": 7,
+          "nonempty_rows": 28,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/time_of_day_trip_distribution_excel/A.csv"
+        },
+        {
+          "sheet": "Graph 1",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        },
+        {
+          "sheet": "Graph 2",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        }
+      ]
+    },
+    {
+      "source": "data/activity_allocation_workbooks/original_legacy/dos_activity_frequency_lotus_wk3.wk3",
+      "returncode": 0,
+      "stdout": "Converted data/activity_allocation_workbooks/original_legacy/dos_activity_frequency_lotus_wk3.wk3 to data/activity_allocation_workbooks/modernized/xlsx/dos_activity_frequency_lotus_wk3.xlsx using LibreOffice Calc Office Open XML.",
+      "stderr": "",
+      "xlsx": "data/activity_allocation_workbooks/modernized/xlsx/dos_activity_frequency_lotus_wk3.xlsx",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "rows": 235,
+          "cols": 44,
+          "nonempty_rows": 155,
+          "formula_cells": 584,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/dos_activity_frequency_lotus_wk3/Sheet1.csv"
+        },
+        {
+          "sheet": "Charts",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        }
+      ]
+    },
+    {
+      "source": "data/activity_allocation_workbooks/original_legacy/dos_apa_paper_tables_lotus_wk3.wk3",
+      "returncode": 0,
+      "stdout": "Converted data/activity_allocation_workbooks/original_legacy/dos_apa_paper_tables_lotus_wk3.wk3 to data/activity_allocation_workbooks/modernized/xlsx/dos_apa_paper_tables_lotus_wk3.xlsx using LibreOffice Calc Office Open XML.",
+      "stderr": "",
+      "xlsx": "data/activity_allocation_workbooks/modernized/xlsx/dos_apa_paper_tables_lotus_wk3.xlsx",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "rows": 8192,
+          "cols": 64,
+          "nonempty_rows": 156,
+          "formula_cells": 429,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/dos_apa_paper_tables_lotus_wk3/Sheet1.csv"
+        },
+        {
+          "sheet": "Charts",
+          "rows": 1,
+          "cols": 1,
+          "nonempty_rows": 0,
+          "formula_cells": 0,
+          "csv": "",
+          "csv_removed_empty": true
+        }
+      ]
+    },
+    {
+      "source": "data/activity_allocation_workbooks/original_legacy/dos_activity_regression_table_lotus_wk1.wk1",
+      "returncode": 0,
+      "stdout": "Converted data/activity_allocation_workbooks/original_legacy/dos_activity_regression_table_lotus_wk1.wk1 to data/activity_allocation_workbooks/modernized/xlsx/dos_activity_regression_table_lotus_wk1.xlsx using LibreOffice Calc Office Open XML.",
+      "stderr": "",
+      "xlsx": "data/activity_allocation_workbooks/modernized/xlsx/dos_activity_regression_table_lotus_wk1.xlsx",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "rows": 46,
+          "cols": 9,
+          "nonempty_rows": 40,
+          "formula_cells": 0,
+          "csv": "data/activity_allocation_workbooks/modernized/csv/dos_activity_regression_table_lotus_wk1/Sheet1.csv"
+        }
+      ]
+    }
+  ],
+  "empty_csv_sidecars_removed": [
+    "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/Current.csv",
+    "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/ACT-MALES.csv",
+    "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/OTHER-FREQ.csv",
+    "data/activity_allocation_workbooks/modernized/csv/activity_allocation_tables_excel/SHOP-FREQ.csv",
+    "data/activity_allocation_workbooks/modernized/csv/time_of_day_trip_distribution_excel/Graph_1.csv",
+    "data/activity_allocation_workbooks/modernized/csv/time_of_day_trip_distribution_excel/Graph_2.csv",
+    "data/activity_allocation_workbooks/modernized/csv/dos_activity_frequency_lotus_wk3/Charts.csv",
+    "data/activity_allocation_workbooks/modernized/csv/dos_apa_paper_tables_lotus_wk3/Charts.csv"
+  ]
+}

@@ -1,0 +1,46 @@
+TABLE 5: Factors Affecting Time Spent at Activities
+
+INDEPENDENT,,        DEPENDENT VARIABLES: TIME SPENT AT
+VARIABLE,|,HOME,,SHOP,,OTHER
+-,|,-,-,-,-,-,-
+MALE,|,-5.9,,-4.3,,-24.1
+,|,(-1.0),,(-2.3),**,(-6.8),***
+,|
+SPOUSE,|,48.7,,5.74,,-40.9
+,|,(7.6),***,(2.8),***,(-10.3),***
+,|
+NKIDS,|,9.2,,0.5,,6
+,|,(3.4),***,(0.6),,(3.6),***
+,|
+WNHOME,|,-262.9,,-30.8,,-62.9
+,|,(-44.2),***,(-16.1),***,(-17.0),***
+,|
+WAHOME,|,37.6,,0.1,,-44.9
+,|,(8.5),***,(0.04),,(-6.3),***
+,|
+SFHOME,|,10.5,,-0.114,,-1.5
+,|,(1.7),*,(-0.06),,(-0.4)
+,|
+DRIVER,|,-9.1,,1.6,,-2.1
+,|,(-2.5),**,(1.4),,(0.9)
+,|
+HHVEH,|,-4,,-0.02,,3.9
+,|,(-2.9),***,(-.04),,(4.5),***
+,|
+CONSTANT,|,1056,,41.8,,100.7
+,|,(113.1),***,(13.9),***,(17.3),***
+,|
+R-squared,|,0.23,,0.04,,0.04
+F-Statistic,|,421.9,,51.7,,50.25
+(Significance F),|,(0.0),,(0.0),,(0.0)
+,|
+N,|
+
+Note: *   statistically significant at 0.10 probability level
+      **  statistically significant at 0.05 probability level
+      *** statistically significant at 0.01 probability level
+      number in parenthesis indicates T-statistic
+
+
+
+

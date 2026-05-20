@@ -1,0 +1,20 @@
+source_relative_path,package_relative_path,decision,reason,size_bytes,sha256
+ALLOCATE.wk1,data/activity_allocation_workbooks/original_legacy/activity_frequency_and_paper_tables_lotus_wk1.wk1,include,Legacy Lotus workbook with aggregate activity-frequency distributions and paper tables.,242665,c89223c7e2984cc96c673731c0547ef729e67e43615c7d3a87e901e4289fd2ff
+activity.xls,data/activity_allocation_workbooks/original_legacy/activity_allocation_tables_excel.xls,include,"Excel workbook consolidating aggregate activity-duration, frequency, regression, and supporting paper tables.",1196032,efe0a427a06c200b8a69c42c7751244047b7374fb1e484c8a2ce382f5a29ffba
+timeofday.xls,data/activity_allocation_workbooks/original_legacy/time_of_day_trip_distribution_excel.xls,include,Excel workbook for work and nonwork travel by hour.,15872,5b42ed1a82ddee075ef8ce92d506c97d9bd1f8e33d9443e51956e32c7203c1ac
+DOS/ALLOCATE.WK3,data/activity_allocation_workbooks/original_legacy/dos_activity_frequency_lotus_wk3.wk3,include,DOS Lotus workbook with activity-frequency distributions.,36717,05fa26ff4b2f2aa0169123f13b857b2be6f34ba88b88aa27f3980fb2f20cfd1b
+DOS/APAPAPER.WK3,data/activity_allocation_workbooks/original_legacy/dos_apa_paper_tables_lotus_wk3.wk3,include,DOS Lotus workbook with APA/JAPA paper table material.,59103,55b4f800e8672cdb67ed805b0fc510a8b2244dce168fbb5e563219a6d1aec3a6
+DOS/TABLE5.WK1,data/activity_allocation_workbooks/original_legacy/dos_activity_regression_table_lotus_wk1.wk1,include,DOS Lotus workbook for activity-regression table material.,5453,156303276ab2989e88708ffe06d35537b18bb1d8f1080c13c115bff7abf29308
+ALLOCATE.ods,,exclude_duplicate_intermediate,OpenDocument copy of ALLOCATE.wk1 content; regenerated XLSX/CSV sidecars are included instead.,,
+activity.doc,,exclude_manuscript_draft,"Manuscript/draft document, not data or code.",,
+activity.sty,,exclude_style_or_template,"Word style/template file, not data or code.",,
+allocator.coa,,exclude_correspondence,"Correspondence/letter file, not archival data or code.",,
+allocator.let,,exclude_correspondence,"Correspondence/letter file, not archival data or code.",,
+allocator.let2,,exclude_correspondence,"Correspondence/letter file, not archival data or code.",,
+allocator.let3,,exclude_correspondence,"Correspondence/letter file, not archival data or code.",,
+doc-activity.pdf,,exclude_bad_or_duplicate_pdf,Zero-page/derived PDF artifact; final paper reference is in paper/.,,
+DOS/JAPA.TWO,,exclude_manuscript_draft,"WordPerfect manuscript/draft file, not data or code.",,
+DRAFTS/,,exclude_drafts_directory,Draft and intermediate files intentionally excluded.,,
+PROGRAMS/PROGA.F,,deduplicate_to_shared_source,Byte-identical copy already staged in _shared_sources/mwcog-trip-chain-fortran.,,
+PROGRAMS/PROG2A.F,,deduplicate_to_shared_source,Byte-identical copy already staged in _shared_sources/mwcog-trip-chain-fortran.,,
+PROGRAMS/PROG6A.F,,deduplicate_to_shared_source,Byte-identical copy already staged in _shared_sources/mwcog-trip-chain-fortran.,,
