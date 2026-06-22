@@ -1,5 +1,9 @@
 # Activity, Travel, And The Allocation Of Time
 
+## Contribution
+
+This paper uses Washington household travel surveys from 1968 and 1987–88 to show how socioeconomic change reshaped the daily allocation of time. It documents how rising female labor-force participation increased work and nonwork travel, reduced time at home, and encouraged households to substitute purchased services and trip chaining for home-based time.
+
 ## Bibliographic Information
 
 - Row ID: `paper-1995-03`
